@@ -4,4 +4,4 @@ const db = require("./db");
 app.use("/api", require("./routes"));
 global.db = db;
 
-app.listen(3000, () => console.log("server started!!"));
+app.listen(4000, () => console.log("server started!!"));
